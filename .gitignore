@@ -1,0 +1,23 @@
+# PLC 編譯產出
+*.compileinfo
+*.compiled
+*.bak
+*.tmp
+*~
+
+# CODESYS
+*.project.~u
+*.crypt
+
+# TwinCAT
+_Boot/
+_CompileInfo/
+_Libraries/
+
+# IDE 設定
+.vscode/
+.idea/
+
+# OS 產生檔案
+Thumbs.db
+.DS_Store
